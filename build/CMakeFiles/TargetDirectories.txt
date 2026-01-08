@@ -1,0 +1,5 @@
+/home/danielarchlinux/ProCalculator3.1-project/build/CMakeFiles/calculator.dir
+/home/danielarchlinux/ProCalculator3.1-project/build/CMakeFiles/edit_cache.dir
+/home/danielarchlinux/ProCalculator3.1-project/build/CMakeFiles/rebuild_cache.dir
+/home/danielarchlinux/ProCalculator3.1-project/build/CMakeFiles/calculator_autogen_timestamp_deps.dir
+/home/danielarchlinux/ProCalculator3.1-project/build/CMakeFiles/calculator_autogen.dir

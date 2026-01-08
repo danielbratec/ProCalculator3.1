@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/danielarchlinux/ProCalculator3.1-project/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
